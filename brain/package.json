@@ -18,8 +18,7 @@
     "directory": "brain"
   },
   "bugs": "https://github.com/Louis-CFM/coucou/issues",
-  "license": "MIT",
-  "author": "Louis Raillé",
+  "author": "raghavburtony-creator",
   "type": "module",
   "bin": {
     "brain": "dist/cli.js"

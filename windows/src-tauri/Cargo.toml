@@ -1,10 +1,9 @@
 [package]
 name = "coucou"
 description = "Coucou for Windows and Linux — Mochi lives at the top of your screen"
-authors = ["Louis Raille"]
+authors = ["raghavburtony-creator"]
 version.workspace = true
 edition.workspace = true
-license.workspace = true
 
 [lib]
 name = "coucou_lib"

@@ -196,14 +196,6 @@ stdenv.mkDerivation {
     '';
     homepage = "https://github.com/Louis-CFM/coucou";
     changelog = "https://github.com/Louis-CFM/coucou/blob/main/CHANGELOG.md";
-    # The code is MIT. The name, Mochi, the icon and the sounds are © Louis Raillé
-    # (LICENSE-ASSETS.md): building and running it for yourself is allowed,
-    # redistributing binaries is not without written permission. Hence `unfree`,
-    # which also keeps it out of public binary caches.
-    license = with lib.licenses; [
-      mit
-      unfree
-    ];
     # Same fields as nixpkgs' maintainers/maintainer-list.nix.
     maintainers = [
       {

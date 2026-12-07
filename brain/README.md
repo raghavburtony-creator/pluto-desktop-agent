@@ -35,7 +35,7 @@ brain cloud add pr-reviewer
 brain cloud add night-shift
 brain cloud status
 ```
-Your settings live in `~/CoucouBrain/.state/config.json`, so an update keeps them. MIT license.
+Your settings live in `~/CoucouBrain/.state/config.json`, so an update keeps them.
 
 ---
 

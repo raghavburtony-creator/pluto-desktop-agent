@@ -143,3 +143,7 @@ Other upstream URLs:
 - `brain/launchd/`, `brain/HANDOFF.md`, `brain/BACKLOG.md` (macOS LaunchAgent; the rest of `brain/` is Node and may be portable).
 - `community/` (Mochi presets), `.gitattributes`, `.gitignore`.
 - `docs/*.md` (`SPEC.md`, `INTEGRATIONS.md`, `ANDROID_*`, `BOTAN_LINK.md`, `IPHONE.md`, `REMOTE.md`, `VOICE.md`, `AGENTS.md`), written for the Mac app.
+
+## Done: license removed
+
+The repo has no `LICENSE` and no license fields: removed from `windows/Cargo.toml`, the two member `Cargo.toml` files, `brain/package.json`, `brain/README.md`, `linux/nix/package.nix`; `linux/arch/PKGBUILD` uses `license=("custom")` (makepkg requires the array). Still to do: the legal/credit text in `docs/*.html`, `docs/IPHONE.md:102`, and the `maintainers` block in `linux/nix/package.nix`.
